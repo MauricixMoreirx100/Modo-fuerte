@@ -1,0 +1,109 @@
+<resources>
+    <string name="app_name">Modo Fuerte</string>
+    <string name="app_subtitle">Recupera el sonido automáticamente</string>
+
+    <!-- Navigation -->
+    <string name="nav_modo_fuerte">Modo Fuerte</string>
+    <string name="nav_pruebas_registro">Pruebas y registro</string>
+
+    <!-- Status bar -->
+    <string name="status_normal_badge">Normal %1$d%%</string>
+    <string name="status_vibrate_badge">Vibrador</string>
+    <string name="status_battery_format">%1$d%%</string>
+    <string name="cd_status_bar_pull">Barra de estado. Desliza hacia abajo o toca para abrir la cortina de notificaciones</string>
+    <string name="cd_warning_status_icon">Aviso silencioso de Modo Fuerte activo en la barra de estado</string>
+    <string name="cd_ringer_status">Estado actual del sonido</string>
+    <string name="cd_battery_level">Nivel de batería</string>
+    <string name="cd_wifi_signal">Señal de red</string>
+
+    <!-- Notification shade -->
+    <string name="shade_title">Cortina de notificaciones</string>
+    <string name="shade_warning_header">Modo Fuerte • Silenciosa</string>
+    <string name="shade_warning_title">Modo Fuerte se activará en 1 minuto</string>
+    <string name="shade_warning_body">Se desactivará el vibrador y el volumen subirá al %1$d%%. ¿Quieres activarlo de una vez o cancelarlo?</string>
+    <string name="shade_action_activate_now">Activar ahora</string>
+    <string name="shade_action_cancel">Cancelar</string>
+    <string name="shade_service_header">Modo Fuerte • Servicio activo</string>
+    <string name="shade_service_body">Vigilando el modo vibración en segundo plano</string>
+    <string name="shade_close_handle">▲ Subir cortina de notificaciones</string>
+    <string name="cd_shade_close">Cerrar cortina de notificaciones</string>
+
+    <!-- Live phone status card -->
+    <string name="status_card_normal_title">Sonido normal activo</string>
+    <string name="status_card_normal_subtitle">Notificaciones audibles al %1$d%% de volumen</string>
+    <string name="status_card_vibrate_title">Celular en modo vibración</string>
+    <string name="status_card_vibrate_subtitle">Las notificaciones no emitirán sonido</string>
+    <string name="status_card_timer_label">Aviso silencioso en %1$s</string>
+    <string name="status_card_skip_wait">Saltar espera</string>
+    <string name="btn_simulate_vibrate">Simular poner celular en vibrador</string>
+    <string name="btn_activate_manual">Activar Modo Fuerte manualmente</string>
+    <string name="cd_phone_state_icon">Indicador visual del estado de sonido del celular</string>
+
+    <!-- Automatic mode card -->
+    <string name="auto_mode_title">Automático al poner vibrador</string>
+    <string name="auto_mode_desc">Detecta el modo vibración y programa un aviso silencioso 1 minuto antes de reactivar el sonido.</string>
+    <string name="auto_mode_wait_label">Tiempo de espera antes del aviso</string>
+    <string name="duration_10s">10s (prueba)</string>
+    <string name="duration_30m">30 min</string>
+    <string name="duration_1h">1 hora</string>
+    <string name="duration_2h">2 horas</string>
+
+    <!-- Fixed daily schedule card -->
+    <string name="schedule_title">Horario fijo diario</string>
+    <string name="schedule_summary_format">Todos los días a las %1$s (aviso %2$s)</string>
+    <string name="schedule_disabled_hint">Activa esta opción para asegurar sonido fuerte cada día a tu hora elegida.</string>
+    <string name="schedule_tap_change">Cambiar hora</string>
+    <string name="btn_simulate_schedule_time">Simular esta hora</string>
+    <string name="dialog_pick_time_title">Elegir horario fijo</string>
+    <string name="dialog_confirm">Aceptar</string>
+    <string name="dialog_cancel">Cancelar</string>
+
+    <!-- Target volume card -->
+    <string name="volume_title">Volumen Modo Fuerte</string>
+    <string name="volume_desc">Nivel al que subirá el timbre y el tono de confirmación al reactivar el sonido.</string>
+    <string name="volume_percent_format">%1$d%%</string>
+
+    <!-- Instant test section -->
+    <string name="btn_test_one_min_now">Probar notificación de 1 minuto ahora</string>
+    <string name="test_one_min_hint">Solo aparecerá un ícono discreto en la barra superior. Desliza hacia abajo para ver el aviso.</string>
+
+    <!-- Companion panel & activity log -->
+    <string name="companion_title">Panel de pruebas y actividad</string>
+    <string name="companion_subtitle">Simula eventos y revisa cada paso en tiempo real</string>
+    <string name="toggle_test_sound_on">Sonido de prueba: ON</string>
+    <string name="toggle_test_sound_off">Sonido de prueba: OFF</string>
+    <string name="toggle_speed_1x">Velocidad aviso: 1x (60s)</string>
+    <string name="toggle_speed_10x">Velocidad aviso: 10x (6s)</string>
+    <string name="scenarios_section_title">Escenarios rápidos</string>
+    <string name="scenario_1_vibrate">1. Poner en vibrador</string>
+    <string name="scenario_2_warning">2. Aviso de 1 min (solo arriba)</string>
+    <string name="scenario_3_schedule">3. Simular horario fijo</string>
+    <string name="scenario_open_shade">Deslizar / abrir cortina de notificaciones</string>
+    <string name="scenario_close_shade">Subir / cerrar cortina de notificaciones</string>
+
+    <!-- Activity log -->
+    <string name="log_title">Registro de actividad</string>
+    <string name="log_clear">Limpiar</string>
+    <string name="log_empty_title">Sin eventos registrados</string>
+    <string name="log_empty_subtitle">Prueba poner el celular en vibrador o lanzar un aviso para ver el historial aquí.</string>
+
+    <!-- Activity log event templates -->
+    <string name="log_app_ready">Servicio de Modo Fuerte listo. Vigilando el modo vibración en segundo plano.</string>
+    <string name="log_vibrate_enabled">Celular puesto en modo vibración.</string>
+    <string name="log_timer_armed">Temporizador automático iniciado: aviso silencioso en %1$s.</string>
+    <string name="log_wait_skipped">Espera omitida por el usuario para probar el aviso de 1 minuto.</string>
+    <string name="log_warning_sent">Aviso silencioso de 1 minuto enviado solo a la barra de estado (sin ventanas emergentes).</string>
+    <string name="log_schedule_simulated">Horario fijo (%1$s) simulado: se envió el aviso silencioso previo (%2$s).</string>
+    <string name="log_activated_manual">Modo Fuerte activado manualmente. Sonido normal restaurado al %1$d%%.</string>
+    <string name="log_activated_notification">Modo Fuerte activado ahora desde la cortina. Sonido normal al %1$d%%.</string>
+    <string name="log_activated_auto">Modo Fuerte activado automáticamente al %1$d%% tras cumplirse el minuto de aviso.</string>
+    <string name="log_warning_cancelled">Activación cancelada desde la notificación. El celular permanece en modo vibración.</string>
+    <string name="log_auto_toggled_on">Detección automática al poner vibrador activada (%1$s).</string>
+    <string name="log_auto_toggled_off">Detección automática al poner vibrador desactivada.</string>
+    <string name="log_schedule_updated">Horario fijo diario ajustado a las %1$s (aviso previo %2$s).</string>
+    <string name="log_schedule_toggled_off">Horario fijo diario desactivado.</string>
+    <string name="log_speed_changed">Velocidad del aviso cambiada a %1$s.</string>
+    <string name="log_sound_changed">Sonido de prueba %1$s.</string>
+    <string name="state_enabled_word">activado</string>
+    <string name="state_disabled_word">desactivado</string>
+</resources>

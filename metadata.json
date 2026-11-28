@@ -1,0 +1,6 @@
+{
+  "name": "Modo Fuerte",
+  "description": "Control inteligente que desactiva el modo vibración automáticamente con aviso silencioso de 1 minuto en la barra de estado.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
